@@ -1,4 +1,9 @@
-extends: default # quartz.config.default.yaml
+extends: default
 configuration:
-  pageTitle: "My Site"
-  baseUrl: https://szymonkwiecinski.github.io/
+  pageTitle: My notes
+  baseUrl: szymonkwiecinski.github.io/content
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
+  - source: github:me/my-plugin # add one
+    enabled: true
