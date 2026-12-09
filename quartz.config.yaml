@@ -1,0 +1,4 @@
+extends: default # quartz.config.default.yaml
+configuration:
+  pageTitle: "My Site"
+  baseUrl: https://szymonkwiecinski.github.io/
