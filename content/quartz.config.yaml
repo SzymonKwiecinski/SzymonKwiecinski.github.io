@@ -5,5 +5,3 @@ configuration:
 plugins:
   - source: "@quartz-community/graph"
     enabled: false # turn off a default plugin
-  - source: github:me/my-plugin # add one
-    enabled: true
