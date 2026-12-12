@@ -1,7 +1,0 @@
-extends: default
-configuration:
-  pageTitle: My notes
-  baseUrl: szymonkwiecinski.github.io
-plugins:
-  - source: "@quartz-community/graph"
-    enabled: false # turn off a default plugin
